@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>我的專屬旅遊行程地圖</title>
+  <style>
+    :root { --primary: #2b5876; --accent: #e07a5f; --bg: #f8f9fa; --text: #333; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif; margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header { background: linear-gradient(135deg, #2b5876, #4e4376); color: #fff; padding: 2.5rem 1rem; text-align: center; }
+    header h1 { margin: 0 0 0.5rem; font-size: 1.8rem; }
+    .container { max-width: 800px; margin: 1.5rem auto; padding: 0 1rem; }
+    .map-box { border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin-bottom: 2rem; background: #fff; }
+    iframe { width: 100%; height: 350px; border: 0; display: block; }
+    .day-card { background: #fff; border-radius: 12px; padding: 1.25rem 1.5rem; margin-bottom: 1.25rem; box-shadow: 0 2px 8px rgba(0,0,0,0.05); border-left: 5px solid var(--accent); }
+    .day-title { font-weight: bold; font-size: 1.2rem; color: var(--primary); margin-bottom: 0.75rem; }
+    ul { padding-left: 1.2rem; margin: 0; }
+    li { margin-bottom: 0.5rem; }
+    .time { font-weight: 600; color: var(--accent); margin-right: 0.4rem; }
+    footer { text-align: center; padding: 2rem; color: #888; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>✈️ 2026 旅遊行程手冊</h1>
+  <p>5 天 4 夜自由行｜景點路線與美食筆記</p>
+</header>
+
+<div class="container">
+  <!-- 地圖區塊：可替換成你自己的 Google My Maps 嵌入碼 -->
+  <div class="map-box">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d207446.2481915292!2d139.6007822371784!3d35.66844146388306!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b857628235d%3A0xcdd8aef709a2b520!2z5p2x5Lqs!5e0!3m2!1szh-TW!2stw!4v1700000000000" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+
+  <!-- Day 1 -->
+  <div class="day-card">
+    <div class="day-title">Day 1｜抵達與市區散步</div>
+    <ul>
+      <li><span class="time">13:00</span> 抵達機場，搭乘特快列車前往市區飯店寄放行李</li>
+      <li><span class="time">15:30</span> 歷史街區散步、在地咖啡廳下午茶</li>
+      <li><span class="time">19:00</span> 必吃人氣晚餐與夜景展望台</li>
+    </ul>
+  </div>
+
+  <!-- Day 2 -->
+  <div class="day-card">
+    <div class="day-title">Day 2｜經典地標與美術館巡禮</div>
+    <ul>
+      <li><span class="time">09:30</span> 公園晨間漫步與建築巡禮</li>
+      <li><span class="time">13:00</span> 特色市集午餐</li>
+      <li><span class="time">16:00</span> 設計選物店街區購物</li>
+    </ul>
+  </div>
+</div>
+
+<footer>Hosted on GitHub Pages</footer>
+</body>
+</html>
